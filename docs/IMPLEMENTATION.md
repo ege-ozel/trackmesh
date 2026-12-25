@@ -27,7 +27,7 @@ Terminology: **Foundation phases 1–8** are the 2026-09/10 build in `PHASE*.md`
 ## Not verified
 
 - The VST3 in FL Studio 20.7+ or any DAW other than Ableton Live 11 and FL Studio 20.6, audio, scaled DPI.
-- Separate physical networks, CGNAT, IP change while paired.
+- A large transfer (around 5 GB), CGNAT, IP change while paired. (Transfer between remote computers: reported working by the owner, 2026-12-25; no log.)
 - Link expiry, a second open from a different device, revocation, the three-device limit. A second open on the same device was refused and clipboard clearing was seen (2026-10-21, see the log); the app's generic error does not show which server reason refused it.
 - Self-hosted HTTPS deployment; deployment of the newest Supabase functions.
 - The 2026-10-21 security pass: owner list and invite limits on the live service, the free-space refusal, a refused claim (see the log).

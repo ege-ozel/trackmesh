@@ -39,7 +39,7 @@
 </p>
 
 > [!NOTE]
-> **Early preview (0.1.0).** Sharing has been checked live on one network, mostly between a PC and a Windows Sandbox on it; separate networks, carrier-grade NAT, audio in the DAW plugin and scaled displays have had little or no live testing. There are no automatic updates yet: install a newer version over the old one. See [Current limits](#current-limits) and [what has been checked](docs/IMPLEMENTATION.md).
+> **Early preview (0.1.0).** Data has been transferred live between remote computers, and most other checks ran between a PC and a Windows Sandbox on one network; large transfers (around 5 GB) have not been tried, and carrier-grade NAT, audio in the DAW plugin and scaled displays have had little or no live testing. There are no automatic updates yet: install a newer version over the old one. See [Current limits](#current-limits) and [what has been checked](docs/IMPLEMENTATION.md).
 
 <table>
   <tr>
@@ -152,7 +152,7 @@ The installer adds Windows Firewall allow rules for TrackMesh on TCP and UDP por
 
 ## Current limits
 
-- PCs connect directly. There is no relay server or NAT hole punching yet, so when neither PC has a reachable direct path (for example both are behind carrier-grade NAT), connecting may fail. One reachable side is enough: an established connection works both ways. Transfers between separate physical networks, behind carrier-grade NAT and across IP changes have not been checked live yet. Relay and mailbox code is kept unbuilt in [future](future/README.md) for after 1.0.
+- PCs connect directly. There is no relay server or NAT hole punching yet, so when neither PC has a reachable direct path (for example both are behind carrier-grade NAT), connecting may fail. One reachable side is enough: an established connection works both ways. Transfers between remote computers have worked live; large transfers (around 5 GB), transfers behind carrier-grade NAT and across IP changes have not been checked live yet. Relay and mailbox code is kept unbuilt in [future](future/README.md) for after 1.0.
 - There is no public directory, no offline pairing queue and no permanent background service. Opening TrackMesh does not notify anyone you haven't invited.
 - Removing a device does not change the project key; the removed device keeps the files and keys it already received.
 - The installer is not code-signed; Windows may show an unrecognized-app warning or block the installation, depending on its settings and policy.
