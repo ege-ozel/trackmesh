@@ -1,4 +1,7 @@
 //! Transport/behaviour construction. Keep protocol names, limits, and transport security here.
+// The NetworkBehaviour derive forwards handler events even to fields whose handler reports
+// none, which newer compilers flag as unreachable inside the generated code.
+#![allow(unreachable_code)]
 use crate::{codec, discovery::configure, identity::keypair, NetworkConfig};
 use anyhow::Result;
 use crypto::Identity;

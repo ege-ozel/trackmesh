@@ -113,11 +113,12 @@ impl NetworkBehaviour for Gate {
     }
     fn on_connection_handler_event(
         &mut self,
-        peer: PeerId,
-        id: ConnectionId,
+        _: PeerId,
+        _: ConnectionId,
         event: THandlerOutEvent<Self>,
     ) {
-        self.allow.on_connection_handler_event(peer, id, event);
+        // The dummy handler reports nothing, so this cannot be called.
+        match event {}
     }
     fn poll(
         &mut self,
